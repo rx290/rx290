@@ -20,7 +20,7 @@
 
 ### A bit about me
 
-I'm **Muhammad As'ad Waseem**. Right now I'm looking for **AI automation or backend engineering roles**, and I'm also applying for a **funded PhD in ML and embedded sensing for manufacturing and robotics** (Germany, the Netherlands, the Nordics).
+I'm **Muhammad As'ad Waseem**. Right now I'm looking for **AI automation or backend engineering roles**, and I'm also applying for a **funded PhD in sign language recognition and Urdu NLP**.
 
 My background is **Salesforce solution engineering**, so I'm used to sitting between what a business asks for and what the platform can actually do. Most of what I build on my own time comes from the same habit. Find the real problem, script it, and keep testing it until it's boring.
 
@@ -203,6 +203,8 @@ I have other experiments too, but these are a good snapshot. Some are still earl
 </picture>
 
 For my master's thesis, I worked with **four radar gesture datasets** and trained compact CNN models at different input resolutions. I also explored **8-bit quantization** and the limits of running models on **ESP32-class microcontrollers**. The other part I found interesting was intent mapping: recognizing a gesture is one thing, but what it should do can change depending on the application you're using.
+
+What I work on now is **Pakistan Sign Language recognition** for people the model has never seen, using body and hand landmarks instead of raw video. [sign-capture](https://github.com/rx290/sign-capture) is the small offline page I use to record signs without storing any video. I'm also working on **understanding short commands in English, Urdu and Roman Urdu**. In all three topics the question is the same: does the model still work for a new person?
 
 <sub>This was research and prototyping, not a commercial deployment.</sub>
 
